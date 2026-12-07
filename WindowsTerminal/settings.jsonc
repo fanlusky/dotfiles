@@ -8,7 +8,7 @@
     "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
     "initialCols": 108,
     "initialRows": 42,
-    "keybindings": 
+    "keybindings":
     [
         {
             "id": "Terminal.FindText",
@@ -19,19 +19,34 @@
             "keys": "alt+shift+d"
         }
     ],
-    "launchMode": "focus",
-    "newTabMenu": 
+    "newTabMenu":
     [
         {
             "type": "remainingProfiles"
+        },
+        {
+            "allowEmpty": false,
+            "entries":
+            [
+                {
+                    "commandline": null,
+                    "name": null,
+                    "source": "Windows.Terminal.SSH",
+                    "type": "matchProfiles"
+                }
+            ],
+            "icon": "\ue969",
+            "inline": "auto",
+            "name": "SSH",
+            "type": "folder"
         }
     ],
-    "profiles": 
+    "profiles":
     {
-        "defaults": 
+        "defaults":
         {
             "cursorShape": "filledBox",
-            "font": 
+            "font":
             {
                 "face": "CaskaydiaCove Nerd Font"
             },
@@ -41,7 +56,7 @@
             "scrollbarState": "hidden",
             "useAcrylic": true
         },
-        "list": 
+        "list":
         [
             {
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
@@ -84,10 +99,29 @@
                 "hidden": true,
                 "name": "Visual Studio Debug Console",
                 "source": "VSDebugConsole"
+            },
+            {
+                "guid": "{66f26e35-a3e9-5d84-9bc5-efc5e8a16fae}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{ed65dc8a-52ee-560d-b9bf-c60964613ad0}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{068f57fd-427d-5d97-aa3b-c32814224281}",
+                "hidden": false,
+                "name": "SSH - msime-forum",
+                "source": "Windows.Terminal.SSH"
             }
         ]
     },
     "schemes": [],
     "themes": [],
-    "useAcrylicInTabRow": false
+    "useAcrylicInTabRow": false,
+    "warning.confirmOnClose": "never"
 }

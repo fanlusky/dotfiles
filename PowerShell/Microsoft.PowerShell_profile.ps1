@@ -38,8 +38,8 @@ function cdime() {
     Set-Location $env:LOCALAPPDATA/MetasequoiaImeTsf
 }
 
-function cdhexo {
-    Set-Location ~/HDisk/Hexo/fanlumaster/
+function cdblog {
+    Set-Location ~/HDisk/Blogs/fanlusky/
 }
 
 function cdhugo {
@@ -161,4 +161,26 @@ function lopenIMEProjects {
             Write-Host "Path not exists: $path" -ForegroundColor Red
         }
     }
+}
+
+function eclaude {
+    everyapi use claude
+}
+
+function ecodex {
+    everyapi use codex
+}
+
+function cdmsime {
+  Set-Location ~/EDisk/CppCodes/IMECodes/MSIME-Windows/
+}
+
+# bypass all permissions
+function bcodex {
+  codex --sandbox danger-full-access --ask-for-approval never
+}
+
+function pwdc {
+  $PWD.Path | Set-Clipboard
+  Get-Location
 }
